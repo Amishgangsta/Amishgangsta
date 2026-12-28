@@ -37,11 +37,11 @@ I develop desktop, web and Android applications, from architecture through relea
 
 **Network analysis.** PlainSight distinguishes a request sent to a domain from a reference to that domain in a response. A reviewer can inspect the underlying browser recording to confirm which occurred.
 
-**[File Lens 0.3.1 · Interactive 3D inspection](https://github.com/Amishgangsta/File-Lens-Open-Anything/releases/tag/v0.3.1)**
+**File Lens · 3D inspection design preview**
 
-The interactive 3D view maps a file’s internal structure. In this Linux executable, each bar represents a range of bytes. Selecting a range reveals its offset and byte values.
+This concept shows an Android app package (APK) in layers. The labels identify folders, compiled code and resources. The side panels show how much space each component uses and summarize the package.
 
-![File Lens 0.3.1 displaying the byte distribution of a Linux executable in 3D](File-Lens-0.3.1-3D.jpg)
+![File Lens design preview showing the layers of an Android APK between two robotic arms, with file sizes on the left and a package overview on the right](File-Lens-3D-APK-preview.jpg)
 
 [File Lens releases](https://github.com/Amishgangsta/File-Lens-Open-Anything/releases) · [PlainSight releases](https://github.com/Amishgangsta/Plain-Sight/releases)
 
