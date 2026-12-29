@@ -26,8 +26,8 @@ I develop desktop, web and Android applications, from architecture through relea
 ## Selected Engineering Projects
 
 - [**Locke Prime**](https://github.com/Locke-Development/Locke_Prime) — I built a litigation workspace where three AI roles challenge a case theory. A proof map links each disputed element to witnesses, exhibits and citations. Administrators can review estimated AI costs by matter and provider.
-- [**File Lens**](https://github.com/Amishgangsta/File-Lens-Open-Anything) — I built a cross-platform desktop application for inspecting and reconstructing software. Its Model Context Protocol (MCP) server exposes 250 tools to AI assistants.
-- [**PlainSight**](https://github.com/Amishgangsta/Plain-Sight) — I developed readers for 35 file types and source-linked explanations in ten languages. The Linux integration lets users open File Lens findings directly in PlainSight.
+- [**File Lens**](https://github.com/Amishgangsta/File-Lens-Open-Anything) — I built a desktop workbench for inspecting and reconstructing software. Its 3D view lets you take a captured website apart layer by layer and compare it across screen sizes. Its MCP server gives AI assistants access to 250 tools.
+- [**PlainSight**](https://github.com/Amishgangsta/Plain-Sight) — I built readers for 35 file types with explanations in ten languages. Open a saved File Lens answer on Linux, Windows or macOS and choose **See proof** to check the evidence behind it.
 
 ## Software Analysis and Digital Forensics
 
@@ -78,4 +78,4 @@ I submitted two Rust contributions to [SoundCraft](https://github.com/storytold/
 
 For consulting, software development, and remote U.S. roles, [contact me on LinkedIn](https://www.linkedin.com/in/randy-v-27b238178/).
 
-For technical questions, use the [File Lens](https://github.com/Amishgangsta/File-Lens-Open-Anything/discussions) or [PlainSight](https://github.com/Amishgangsta/Plain-Sight/discussions) discussions.
+Have you tried [File Lens](https://github.com/Amishgangsta/File-Lens-Open-Anything/discussions) or [PlainSight](https://github.com/Amishgangsta/Plain-Sight/discussions)? Tell me what you were trying to do and where you got stuck. A small detail like a button you couldn’t find helps me decide what to improve next.
